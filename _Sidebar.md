@@ -1,5 +1,5 @@
-# Gameplay
-Blocks
-Items
-Enchants
-Dimensions
+**Gameplay**
+* Blocks
+* Items
+* Enchants
+* Dimensions
