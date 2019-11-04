@@ -1,0 +1,3 @@
+Upgrades:
+Bottomless pit
+Range
