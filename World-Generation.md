@@ -1,7 +1,7 @@
 ### World Generation
-Urns
-Crystal Heart
-Greatwood tree
-Witchwood tree
-Leviathan Blossom
-Mandrake
+Urns  
+Crystal Heart  
+Greatwood tree  
+Witchwood tree  
+Leviathan Blossom  
+Mandrake  
