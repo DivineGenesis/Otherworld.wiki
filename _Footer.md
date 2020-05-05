@@ -1,1 +1,1 @@
-Heyo! Im a footer
+© DivineGenesis 2020
