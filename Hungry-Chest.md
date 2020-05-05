@@ -1,3 +1,3 @@
-Upgrades:
+### Upgrades
 Bottomless pit
 Range
