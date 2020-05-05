@@ -1,3 +1,3 @@
 ### Upgrades
-Bottomless pit
-Range
+Bottomless pit  
+Range  
