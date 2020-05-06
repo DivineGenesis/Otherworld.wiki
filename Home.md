@@ -3,4 +3,9 @@
 
 # **Welcome to the Otherworld wiki!**
 
-***
+|![]()Fundamentals|
+|--|
+|**![]()World Generation**|
+|**![]()Blocks**|
+|**![]()Items**|
+|**![]()Mobs**|
