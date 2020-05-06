@@ -1,0 +1,1 @@
+Spawns underground in caves, drops life crystal
