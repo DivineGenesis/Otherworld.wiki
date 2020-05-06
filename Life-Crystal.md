@@ -1,0 +1,1 @@
+Drops from Crystal Hearts, increases health by 1 heart. can gain up to 10 hearts
