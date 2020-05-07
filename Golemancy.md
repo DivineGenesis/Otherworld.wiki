@@ -1,0 +1,2 @@
+Golemancy is split into two things, the mind and body.
+The body is the golems physical form meaning the golems attributes differ depending on the material it is composed of. The mind is the golem's non-physical form. The mind is determined by the scroll placed in the golem's mouth. The tasks the golem does is dependent on what the scroll says. The golem will stay inanimate until the scroll is placed within the golems mouth
