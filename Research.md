@@ -3,6 +3,6 @@ Studying a specific element will give research points towards that element. With
 
 ### Research Topics
 [[Fundamentals|Fundamentals]]
-Artifice
+[[Artifice|Artifice]]
 [[Golemancy|Golemancy]]
-Divinity
+[[Divinity|Divinity]]
