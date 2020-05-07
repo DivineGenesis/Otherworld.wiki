@@ -1,5 +1,5 @@
 ### Requirements for unlocking tab
-* Certain level of insanity 
+* Certain level of insanity  
 
 * Voodoo
 * * Poppets
