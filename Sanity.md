@@ -8,13 +8,13 @@ Magic can be unstable, especially to a person. With the interaction to magical t
 * Not interacting with magical things
 
 ### Gaining Insanity
-Magic crafting
-Breaking evil flowers
-Placing magic blocks
-Placing golems
-Being in the dark
-Killing mandrakes
-Researching
+* Magic crafting
+* Breaking evil flowers
+* Placing magic blocks
+* Placing golems
+* Being in the dark
+* Killing mandrakes
+* Researching
 
 Insanity causes
 Shadow monsters to spawn and attack
