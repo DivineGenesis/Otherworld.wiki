@@ -6,3 +6,4 @@ Studying a specific element will give research points towards that element. With
 [[Artifice|Artifice]]
 [[Golemancy|Golemancy]]
 [[Divinity|Divinity]]
+[[Forbidden Magic|Forbidden-Magic]]
